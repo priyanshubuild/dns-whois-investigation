@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "priyanshugupta.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "priyanshugupta.com.",
+      "type": 16,
+      "TTL": 3600,
+      "data": "google-site-verification=_02pCzOIFXeL9UMXrQPOYGVOs64XVvjIPBgZAQmOSIA"
+    }
+  ],
+  "Comment": "Response from 173.201.75.18."
+}

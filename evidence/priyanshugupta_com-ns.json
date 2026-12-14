@@ -1,0 +1,29 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "priyanshugupta.com.",
+      "type": 2
+    }
+  ],
+  "Answer": [
+    {
+      "name": "priyanshugupta.com.",
+      "type": 2,
+      "TTL": 3600,
+      "data": "ns36.domaincontrol.com."
+    },
+    {
+      "name": "priyanshugupta.com.",
+      "type": 2,
+      "TTL": 3600,
+      "data": "ns35.domaincontrol.com."
+    }
+  ],
+  "Comment": "Response from 97.74.107.18."
+}

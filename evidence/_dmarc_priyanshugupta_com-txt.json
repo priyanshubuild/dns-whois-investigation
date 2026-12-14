@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "_dmarc.priyanshugupta.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "_dmarc.priyanshugupta.com.",
+      "type": 16,
+      "TTL": 3600,
+      "data": "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;"
+    }
+  ],
+  "Comment": "Response from 97.74.107.18."
+}

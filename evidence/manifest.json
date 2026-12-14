@@ -1,0 +1,156 @@
+[
+  {
+    "name": "priyanshugupta.com",
+    "type": "A",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=A",
+    "file": "priyanshugupta_com-a.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "priyanshugupta.com.",
+        "type": 1,
+        "TTL": 600,
+        "data": "216.198.79.1"
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.117Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "AAAA",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=AAAA",
+    "file": "priyanshugupta_com-aaaa.json",
+    "status": 0,
+    "answers": [],
+    "observed_at": "2026-12-14T19:12:20.206Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "NS",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=NS",
+    "file": "priyanshugupta_com-ns.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "priyanshugupta.com.",
+        "type": 2,
+        "TTL": 3600,
+        "data": "ns36.domaincontrol.com."
+      },
+      {
+        "name": "priyanshugupta.com.",
+        "type": 2,
+        "TTL": 3600,
+        "data": "ns35.domaincontrol.com."
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.232Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "SOA",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=SOA",
+    "file": "priyanshugupta_com-soa.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "priyanshugupta.com.",
+        "type": 6,
+        "TTL": 3600,
+        "data": "ns35.domaincontrol.com. dns.jomax.net. 2026120700 28800 7200 604800 600"
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.260Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "MX",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=MX",
+    "file": "priyanshugupta_com-mx.json",
+    "status": 0,
+    "answers": [],
+    "observed_at": "2026-12-14T19:12:20.283Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "TXT",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=TXT",
+    "file": "priyanshugupta_com-txt.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "priyanshugupta.com.",
+        "type": 16,
+        "TTL": 3600,
+        "data": "google-site-verification=_02pCzOIFXeL9UMXrQPOYGVOs64XVvjIPBgZAQmOSIA"
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.309Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "CAA",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=CAA",
+    "file": "priyanshugupta_com-caa.json",
+    "status": 0,
+    "answers": [],
+    "observed_at": "2026-12-14T19:12:20.335Z"
+  },
+  {
+    "name": "priyanshugupta.com",
+    "type": "DS",
+    "url": "https://dns.google/resolve?name=priyanshugupta.com&type=DS",
+    "file": "priyanshugupta_com-ds.json",
+    "status": 0,
+    "answers": [],
+    "observed_at": "2026-12-14T19:12:20.399Z"
+  },
+  {
+    "name": "_dmarc.priyanshugupta.com",
+    "type": "TXT",
+    "url": "https://dns.google/resolve?name=_dmarc.priyanshugupta.com&type=TXT",
+    "file": "_dmarc_priyanshugupta_com-txt.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "_dmarc.priyanshugupta.com.",
+        "type": 16,
+        "TTL": 3600,
+        "data": "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;"
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.426Z"
+  },
+  {
+    "name": "www.priyanshugupta.com",
+    "type": "CNAME",
+    "url": "https://dns.google/resolve?name=www.priyanshugupta.com&type=CNAME",
+    "file": "www_priyanshugupta_com-cname.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "www.priyanshugupta.com.",
+        "type": 5,
+        "TTL": 3600,
+        "data": "1d4a0a410127a409.vercel-dns-017.com."
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.451Z"
+  },
+  {
+    "name": "cc.priyanshugupta.com",
+    "type": "CNAME",
+    "url": "https://dns.google/resolve?name=cc.priyanshugupta.com&type=CNAME",
+    "file": "cc_priyanshugupta_com-cname.json",
+    "status": 0,
+    "answers": [
+      {
+        "name": "cc.priyanshugupta.com.",
+        "type": 5,
+        "TTL": 3600,
+        "data": "e63007583cf08148.vercel-dns-017.com."
+      }
+    ],
+    "observed_at": "2026-12-14T19:12:20.477Z"
+  }
+]

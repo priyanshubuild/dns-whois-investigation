@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "www.priyanshugupta.com.",
+      "type": 5
+    }
+  ],
+  "Answer": [
+    {
+      "name": "www.priyanshugupta.com.",
+      "type": 5,
+      "TTL": 3600,
+      "data": "1d4a0a410127a409.vercel-dns-017.com."
+    }
+  ],
+  "Comment": "Response from 173.201.75.18."
+}
